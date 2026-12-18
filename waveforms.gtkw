@@ -1,0 +1,29 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Fri Dec 18 06:59:18 2026
+[*]
+[dumpfile] "D:\swynex\Digital_Controller_Internship\controller_wave.vcd"
+[dumpfile_mtime] "Fri Dec 18 06:56:36 2026"
+[dumpfile_size] 1053
+[savefile] "D:\swynex\Digital_Controller_Internship\waveforms.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -56 -8
+*-15.700356 68 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 150
+[sst_expanded] 1
+[sst_vpaned_height] 153
+@28
+tb_digital_controller.enable
+tb_digital_controller.expected_output
+@420
+tb_digital_controller.i
+@28
+tb_digital_controller.input_a
+tb_digital_controller.input_b
+tb_digital_controller.output_y
+@29
+tb_digital_controller.reset
+[pattern_trace] 1
+[pattern_trace] 0

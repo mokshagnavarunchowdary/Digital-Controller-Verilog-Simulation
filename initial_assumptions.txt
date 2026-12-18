@@ -1,0 +1,35 @@
+PROJECT: DIGITAL CONTROLLER (SIMULATED)
+TASK: SPECIFY LOGIC
+
+1. INPUT SIGNALS
+- reset
+- enable
+- input_a
+- input_b
+
+2. OUTPUT SIGNAL
+- expected_output
+
+3. DATA FORMAT
+- Control and data signals use binary values (0 or 1).
+- case_id is a text identifier.
+
+4. INITIAL OBSERVATION
+From the 16 supplied test records, the output is HIGH only when:
+- reset = 0
+- enable = 1
+- input_a = 1
+- input_b = 1
+
+5. INITIAL LOGIC HYPOTHESIS
+Y = ~reset & enable & input_a & input_b
+
+6. DESIGN ASSUMPTIONS
+- Clock behavior: Not specified.
+- Reset polarity: Not formally specified.
+- Reset timing: Not specified.
+- Logic architecture: To be confirmed.
+
+7. LIMITATIONS
+- The supplied dataset contains only 16 test cases.
+- The intended hardware architecture is not explicitly defined.

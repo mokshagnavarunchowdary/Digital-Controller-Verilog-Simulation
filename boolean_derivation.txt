@@ -1,0 +1,24 @@
+PROJECT: DIGITAL CONTROLLER
+TASK: BOOLEAN LOGIC DERIVATION
+
+INPUTS:
+R = reset
+E = enable
+A = input_a
+B = input_b
+
+OBSERVATION:
+Output is HIGH only when:
+R = 0, E = 1, A = 1, B = 1.
+
+BOOLEAN EXPRESSION:
+
+Y = ~R & E & A & B
+
+LOGIC OPERATIONS:
+1. NOT operation on reset.
+2. AND operation between all four conditions.
+
+CONCLUSION:
+The output becomes HIGH only when all
+four conditions are satisfied.
